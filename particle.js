@@ -5,12 +5,15 @@ class Particle {
         this.acceleration = createVector(0, 0)
         this.mass = mass
         this.radius = sqrt(mass) * 2
-        this.color = color(random(80, 255), random(80, 255), random(80, 255))
+        this.rgb = [random(80, 255), random(80, 255), random(80, 255)]
     }
 
     draw() {
         noStroke()
-        fill(this.color)
+        if (this.heavy) fill(theme.heavy)
+        // darker shades on the light theme so pale particles stay visible
+        else if (themeName === 'light') fill(this.rgb[0] * 0.65, this.rgb[1] * 0.65, this.rgb[2] * 0.65)
+        else fill(this.rgb)
         circle(this.position.x, this.position.y, this.radius * 2)
     }
 

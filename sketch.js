@@ -3,9 +3,38 @@ let particles = []
 let trails = true
 let paused = false
 
+// two themes: dark (default) and light
+const themes = {
+    dark: { bg: [5, 6, 10], heavy: [255, 212, 121] },
+    light: { bg: [247, 247, 251], heavy: [200, 140, 0] }
+}
+let themeName = localStorage.getItem('pp-theme') === 'light' ? 'light' : 'dark'
+let theme = themes[themeName]
+
+function applyTheme() {
+    theme = themes[themeName]
+    document.body.classList.toggle('light', themeName === 'light')
+    background(theme.bg[0], theme.bg[1], theme.bg[2]) // repaint so old trails don't linger
+}
+
+function toggleTheme() {
+    themeName = themeName === 'dark' ? 'light' : 'dark'
+    localStorage.setItem('pp-theme', themeName)
+    applyTheme()
+}
+
+function overButton(e) {
+    return e && e.target && e.target.closest && e.target.closest('#theme-toggle')
+}
+
 function setup() {
     createCanvas(windowWidth, windowHeight)
     spawn()
+    applyTheme()
+    document.getElementById('theme-toggle').addEventListener('click', (e) => {
+        e.stopPropagation()
+        toggleTheme()
+    })
 }
 
 function spawn() {
@@ -28,7 +57,7 @@ function spawn() {
 }
 
 function draw() {
-    background(5, 6, 10, trails ? 40 : 255)
+    background(theme.bg[0], theme.bg[1], theme.bg[2], trails ? 40 : 255)
     let dt = min(deltaTime / 1000, 1 / 30)
 
     if (!paused) {
@@ -46,15 +75,17 @@ function draw() {
     }
 }
 
-function mousePressed() {
+function mousePressed(e) {
+    if (overButton(e)) return
     let big = new Particle(mouseX, mouseY, 60)
-    big.color = color(255, 212, 121)
+    big.heavy = true
     particles.push(big)
 }
 
 function keyPressed() {
     if (key == "r") spawn()
     if (key == "t") trails = !trails
+    if (key == "l") toggleTheme()
     if (key == " ") paused = !paused
 }
 
