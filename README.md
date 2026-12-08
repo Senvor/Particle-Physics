@@ -18,11 +18,11 @@ A gravity sandbox in the browser: 100 particles pull on each other and form litt
 
 ## What is it?
 
-Every particle acts like a planet. Each one pulls on every other one with gravity, based on its mass and how far away it is, so they orbit, slingshot and crash into clumps. They sit way closer together than real planets so you don't have to wait a year to see an orbit.
+This is a little gravity sandbox. Every particle acts like a planet and pulls on every other one based on its mass and distance, so you get orbits, slingshots, and the occasional pile-up into a clump. I packed them far closer together than real planets so you can see an orbit in seconds instead of waiting a year.
 
-You can drop a big heavy gold particle anywhere with a click and watch everything around it get pulled in, toggle trails to see the orbit paths, pause, or respawn the whole thing.
+Click anywhere to drop a big, heavy gold particle and watch everything nearby get dragged toward it. You can also turn on trails to see the orbit paths, pause, or respawn the whole thing.
 
-It started from the Hack Club [Particle Physics workshop](https://workshops.hackclub.com/particle_physics/), then I added my own stuff on top: the clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
+It started from the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. On top of that I added the clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
 
 ## Features
 
@@ -113,7 +113,7 @@ Particle-Physics/
 
 ## AI Usage
 
-AI helped with parts of this project (some of the sim fixes and README wording). I reviewed, tested and tweaked everything myself.
+AI helped with parts of this project (some of the sim fixes). I reviewed, tested and tweaked everything myself.
 
 ## License
 
