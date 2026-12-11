@@ -4,7 +4,7 @@
 
 **A tiny universe where everything pulls on everything.**
 
-A gravity sandbox in the browser: 100 particles pull on each other and form little chaotic solar systems.
+A gravity sandbox that runs in your browser. 100 particles tug on each other and end up as small, messy solar systems.
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B4TE3MN1G/Senvor/Particle-Physics)
 
@@ -18,43 +18,43 @@ A gravity sandbox in the browser: 100 particles pull on each other and form litt
 
 ## What is it?
 
-This is a little gravity sandbox. Every particle acts like a planet and pulls on every other one based on its mass and distance, so you get orbits, slingshots, and the occasional pile-up into a clump. I packed them far closer together than real planets so you can see an orbit in seconds instead of waiting a year.
+It's a small gravity sandbox. Each particle behaves like a planet, and every one of them pulls on all the others depending on mass and distance. You get orbits, slingshots, and every so often a few of them collapse into a clump. I crammed them way closer together than real planets would be, so an orbit takes seconds to play out instead of a whole year.
 
-Click anywhere to drop a big, heavy gold particle and watch everything nearby get dragged toward it. You can also turn on trails to see the orbit paths, pause, or respawn the whole thing.
+Click anywhere and a big, heavy gold particle appears, and the ones nearby get dragged toward it. You can also switch on trails to see where everything has been, pause the sim, or respawn the lot.
 
-It started from the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. On top of that I added the clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
+The starting point was the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. I built on it with the clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
 
 ## Features
 
-- **Real gravity between every pair** of particles, using mass and distance
-- **Starts spinning**: particles spawn in a ring around the center with a push sideways, so they orbit instead of just falling in
-- **Random sizes**: each particle gets a random mass, and bigger mass means a bigger circle
-- **Better spawn spacing**, so particles don't start on top of each other
-- **Heavy gold particle** dropped wherever you click
-- **Trails** that show the orbit paths
-- **Pause and respawn** whenever you want
-- **HUD** with the controls, particle count and FPS
+- **Real gravity between every pair** of particles, based on mass and distance
+- **Spinning start**: particles spawn in a ring around the centre with a sideways push, so they orbit instead of dropping straight in
+- **Random sizes**: every particle gets a random mass, and heavier ones are drawn bigger
+- **Better spawn spacing**, so nothing begins on top of something else
+- **Heavy gold particle** that lands wherever you click
+- **Trails** showing the orbit paths
+- **Pause and respawn** any time
+- **HUD** with the controls, the particle count and FPS
 
 <div align="center">
   <img src="images/closeup.png" alt="Close up of the particles with trails" width="800" />
   <br/>
-  <i>A close up with trails on.</i>
+  <i>Zoomed in with trails switched on.</i>
 </div>
 
 ## Controls
 
 - **Click** - drop a big heavy gold particle
 - **R** - respawn all particles
-- **T** - turn trails on/off
+- **T** - trails on or off
 - **Space** - pause
 
 ## Getting Started
 
 ### Dependencies
 
-- Any modern browser (Chrome, Firefox, Edge, Safari)
-- [p5.js](https://p5js.org/) v1.9.4, loaded from a CDN so nothing to install
-- Optional: a local server like VS Code Live Server or Python
+- A modern browser (Chrome, Firefox, Edge or Safari)
+- [p5.js](https://p5js.org/) v1.9.4, pulled in from a CDN so there's nothing to install
+- Optional: a local server, like VS Code Live Server or Python's
 
 ### Installing
 
@@ -63,30 +63,30 @@ git clone https://github.com/Senvor/Particle-Physics.git
 cd Particle-Physics
 ```
 
-No build step and no packages needed.
+There's no build step and no packages.
 
 ### Running it
 
-- Easiest: open the live preview at https://particlephysics.senvor.dev/
-- Or run it locally:
-  1. Start a local server in the folder
-  2. Open the address it prints in your browser
+- The quickest way is the live preview at https://particlephysics.senvor.dev/
+- To run it locally:
+  1. Start a local server inside the folder
+  2. Open the address it gives you in your browser
 
 ```
 python -m http.server 8000
 ```
 
-Then go to http://localhost:8000
+Then head to http://localhost:8000
 
 ## Help
 
-- Blank page? Open it through a local server or the live link instead of double clicking `index.html`, and check your internet since p5.js loads from a CDN.
-- Running slow? Press **R** to respawn, or turn trails off with **T**.
-- Particles all clumped in one spot? That's gravity doing its thing. Press **R** to start fresh.
+- Blank page? Load it through a local server or the live link rather than double clicking `index.html`, and make sure you're online, since p5.js comes from a CDN.
+- Laggy? Hit **R** to respawn, or turn trails off with **T**.
+- Everything piled up in one spot? That's just gravity doing its job. Press **R** and start over.
 
 ## Tech Stack
 
-- **p5.js** - drawing and vectors
+- **p5.js** - drawing and vector maths
 - **JavaScript** - the physics and particle logic
 - **HTML + CSS** - the page and the HUD box
 - **GitHub Pages** - hosting
@@ -107,14 +107,14 @@ Particle-Physics/
 ## What I Learned
 
 - Using vectors for position, velocity and acceleration
-- Newton's law of gravity in code, and softening it so close particles don't explode
-- Using delta time so the speed doesn't depend on frame rate
-- Giving particles a starting spin so they actually orbit
+- Writing Newton's law of gravity in code, and softening it so particles that get close don't blow up
+- Using delta time so speed doesn't change with frame rate
+- Giving particles a starting spin so they really do orbit
 
 ## AI Usage
 
-AI helped with parts of this project (some of the sim fixes). I reviewed, tested and tweaked everything myself.
+I used AI for a few parts of this project, mostly some of the sim fixes. I went through, tested and adjusted everything myself.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE). You're free to use, modify, and share it, as long as the original copyright notice is kept.
+Particle Physics uses the [MIT License](LICENSE). Use it, change it, share it however you like, just keep the original copyright notice with it.
