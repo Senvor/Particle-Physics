@@ -4,7 +4,7 @@
 
 **A tiny universe where everything pulls on everything.**
 
-A gravity sandbox that runs in your browser. 100 particles tug on each other and end up as small, messy solar systems.
+What happens when everything pulls on everything? Messy little solar systems, it turns out.
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B4TE3MN1G/Senvor/Particle-Physics)
 
@@ -18,22 +18,22 @@ A gravity sandbox that runs in your browser. 100 particles tug on each other and
 
 ## What is it?
 
-It's a small gravity sandbox. Each particle behaves like a planet, and every one of them pulls on all the others depending on mass and distance. You get orbits, slingshots, and every so often a few of them collapse into a clump. I crammed them way closer together than real planets would be, so an orbit takes seconds to play out instead of a whole year.
+So basically, it's a little gravity sandbox. Every particle acts like a planet and pulls on all the other ones depending on how big and how close they are. You end up getting orbits, slingshots, and sometimes a bunch of them just crash together and form a clump. I made them spawn way closer than real planets are in space, so an orbit only takes a few seconds instead of a whole year.
 
-Click anywhere and a big, heavy gold particle appears, and the ones nearby get dragged toward it. You can also switch on trails to see where everything has been, pause the sim, or respawn the lot.
+When you click anywhere in the space, it drops in a huge, heavy gold particle that drags everything nearby right toward it. You can also turn on trails to see their paths, pause it, or just reset the whole thing.
 
-The starting point was the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. I built on it with the clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
+The starting point was the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. I built on it with my own addons like clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
 
 ## Features
 
-- **Real gravity between every pair** of particles, based on mass and distance
-- **Spinning start**: particles spawn in a ring around the centre with a sideways push, so they orbit instead of dropping straight in
-- **Random sizes**: every particle gets a random mass, and heavier ones are drawn bigger
-- **Better spawn spacing**, so nothing begins on top of something else
-- **Heavy gold particle** that lands wherever you click
-- **Trails** showing the orbit paths
-- **Pause and respawn** any time
-- **HUD** with the controls, the particle count and FPS
+- **Real gravity between every pair** of particles, based on mass and distance.
+- **Spinning start**: particles spawn in a ring around the centre with a sideways push, so they orbit instead of forming a clamp.
+- **Random sizes**: every particle gets a random mass, and size according to their mass.
+- **Better spawn spacing**, so nothing spawns on top of another particle.
+- **Big golden particle** that lands wherever you click.
+- **Trails** showing the orbit paths.
+- **Pause and respawn** any time.
+- **HUD** with the controls, particle count and FPS.
 
 <div align="center">
   <img src="images/closeup.png" alt="Close up of the particles with trails" width="800" />
@@ -81,7 +81,7 @@ Then head to http://localhost:8000
 ## Help
 
 - Blank page? Load it through a local server or the live link rather than double clicking `index.html`, and make sure you're online, since p5.js comes from a CDN.
-- Laggy? Hit **R** to respawn, or turn trails off with **T**.
+- Laggy? Press **R** to respawn, or turn trails off with **T**.
 - Everything piled up in one spot? That's just gravity doing its job. Press **R** and start over.
 
 ## Tech Stack
@@ -106,14 +106,14 @@ Particle-Physics/
 
 ## What I Learned
 
-- Using vectors for position, velocity and acceleration
-- Writing Newton's law of gravity in code, and softening it so particles that get close don't blow up
-- Using delta time so speed doesn't change with frame rate
-- Giving particles a starting spin so they really do orbit
+- Using vectors for position, velocity and acceleration for movement calculation.
+- Newton's law of gravity in code, and softening it so particles that get close enough don't blow up.
+- Using delta time so speed doesn't change with frame rate.
+- Giving particles a starting spin so they orbit and move instead of aggregating.
 
 ## AI Usage
 
-I used AI for a few parts of this project, mostly some of the sim fixes. I went through, tested and adjusted everything myself.
+I used AI for a few parts of this project, mostly some of the simulation fixes and debugging. I tested and adjusted everything myself.
 
 ## License
 
