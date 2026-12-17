@@ -18,15 +18,15 @@ What happens when everything pulls on everything? Messy little solar systems, it
 
 ## What is it?
 
-So basically, it's a little gravity sandbox. Every particle acts like a planet and pulls on all the other ones depending on how big and how close they are. You end up getting orbits, slingshots, and sometimes a bunch of them just crash together and form a clump. I made them spawn way closer than real planets are in space, so an orbit only takes a few seconds instead of a whole year.
+It is a Gravity Sandbox where every particle acts like a planet and pulls on eachothers depending on how big and how close they are. It also shows the paths of the planets called orbits, and slingshots, and sometimes a bunch of them just crash together and form a clump. I made them spawn way closer than real planets in space, so an orbit only takes a few seconds instead of a whole year.
 
-When you click anywhere in the space, it drops in a huge, heavy gold particle that drags everything nearby right toward it. You can also turn on trails to see their paths, pause it, or just reset the whole thing.
+When you click anywhere in the space, it drops in a huge, heavy gold particle that pulls everything nearby right toward it. You can also turn on trails to see their paths, and pause it to stop all the planets, or just reset the whole thing.
 
 The starting point was the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. I built on it with my own addons like clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
 
 ## Features
 
-- **Real gravity between every pair** of particles, based on mass and distance.
+- **Real gravity between every planets** like particles, based on mass and distance.
 - **Spinning start**: particles spawn in a ring around the centre with a sideways push, so they orbit instead of forming a clamp.
 - **Random sizes**: every particle gets a random mass, and size according to their mass.
 - **Better spawn spacing**, so nothing spawns on top of another particle.
@@ -80,9 +80,9 @@ Then head to http://localhost:8000
 
 ## Help
 
-- Blank page? Load it through a local server or the live link rather than double clicking `index.html`, and make sure you're online, since p5.js comes from a CDN.
+- Blank page? Reload the tab or Restart your Browser.
 - Laggy? Press **R** to respawn, or turn trails off with **T**.
-- Everything piled up in one spot? That's just gravity doing its job. Press **R** and start over.
+- Everything piled up in one spot? That's just gravity doing its work. Press **R** and start over.
 
 ## Tech Stack
 
