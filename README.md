@@ -8,7 +8,7 @@ What happens when everything pulls on everything? Messy little solar systems, it
 
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B4TE3MN1G/Senvor/Particle-Physics)
 
-**[Live Preview](https://particlephysics.senvor.dev/)**
+**[Website](https://particlephysics.senvor.dev/)**
 
 <a href="https://particlephysics.senvor.dev/"><img src="images/preview.png" alt="Particle Physics running in the browser" width="800" /></a>
 
