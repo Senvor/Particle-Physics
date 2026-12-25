@@ -24,6 +24,10 @@ When you click anywhere in the space, it drops in a huge, heavy gold particle th
 
 The starting point was the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. I built on it with my own addons like clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
 
+## Why I Built It
+
+I wanted to level up my programming and see what you can make with just code in a browser. Gravity felt perfect for that, because a few simple rules give you orbits, slingshots and crashes you never planned.
+
 ## Features
 
 - **Real gravity between every planets** like particles, based on mass and distance.
