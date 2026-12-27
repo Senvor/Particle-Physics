@@ -18,11 +18,11 @@ What happens when everything pulls on everything? Messy little solar systems, it
 
 ## What is it?
 
-It is a Gravity Sandbox where every particle acts like a planet and pulls on eachothers depending on how big and how close they are. It also shows the paths of the planets called orbits, and slingshots, and sometimes a bunch of them just crash together and form a clump. I made them spawn way closer than real planets in space, so an orbit only takes a few seconds instead of a whole year.
+It is a Gravity Sandbox where every particle acts like a planet and pulls on each other depending on how big and how close they are. It also shows the planets' paths, called orbits, and their slingshots, and sometimes a bunch of them just crash together and form a clump. I made them spawn way closer than real planets in space, so an orbit only takes a few seconds instead of a whole year.
 
 When you click anywhere in the space, it drops in a huge, heavy gold particle that pulls everything nearby right toward it. You can also turn on trails to see their paths, and pause it to stop all the planets, or just reset the whole thing.
 
-The starting point was the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. I built on it with my own addons like clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
+The starting point was the Hack Club [Particle Physics](https://workshops.hackclub.com/particle_physics/) workshop. I built on it with my own add-ons like clickable heavy particle, trails, pause, respawn, random sizes with better spawn spacing, and a small HUD.
 
 ## Why I Built It
 
@@ -30,9 +30,9 @@ I wanted to level up my programming and see what you can make with just code in 
 
 ## Features
 
-- **Real gravity between every planets** like particles, based on mass and distance.
-- **Spinning start**: particles spawn in a ring around the centre with a sideways push, so they orbit instead of forming a clamp.
-- **Random sizes**: every particle gets a random mass, and size according to their mass.
+- **Real gravity between all the planet-like particles**, based on mass and distance.
+- **Spinning start**: particles spawn in a ring around the centre with a sideways push, so they orbit instead of forming a clump.
+- **Random sizes**: every particle gets a random mass, and a size that matches its mass.
 - **Better spawn spacing**, so nothing spawns on top of another particle.
 - **Big golden particle** that lands wherever you click.
 - **Trails** showing the orbit paths.
