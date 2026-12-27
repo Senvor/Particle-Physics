@@ -37,6 +37,7 @@ I wanted to level up my programming and see what you can make with just code in 
 - **Big golden particle** that lands wherever you click.
 - **Trails** showing the orbit paths.
 - **Pause and respawn** any time.
+- **Dark and light themes**, with the button in the top right corner.
 - **HUD** with the controls, particle count and FPS.
 
 <div align="center">
@@ -50,6 +51,7 @@ I wanted to level up my programming and see what you can make with just code in 
 - **Click** - drop a big heavy gold particle
 - **R** - respawn all particles
 - **T** - trails on or off
+- **L** - dark or light theme
 - **Space** - pause
 
 ## Getting Started
